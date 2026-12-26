@@ -1,0 +1,20 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+
+# Signing keys
+*.keystore
+*.jks
+keystore.properties
+/keystore/
+
+# The repository holds source code only
+*.md
+*.apk
+*.aab
+/dist/
+/google-play/
+/research/
+/store/
+/testdata/
